@@ -1,0 +1,23 @@
+{
+  "name": "Synter",
+  "key": "synter",
+  "host": "perplexity",
+  "version": "1.0.0",
+  "description": "Cross-platform paid media execution and marketing analytics across 30+ ad platforms (Google, Meta, LinkedIn, Microsoft, Reddit, TikTok, X, Amazon, Apple, StackAdapt, Vibe CTV, Walmart, and more), plus GA4, Search Console, PostHog, Mixpanel, and CRMs. New campaigns start paused; spend changes require explicit approval.",
+  "mcp": {
+    "url": "https://mcp.synterai.com",
+    "readonlyUrl": "https://mcp.synterai.com/mcp/directory",
+    "transport": "streamable-http",
+    "auth": "oauth2 (browser sign-in, PKCE S256, Dynamic Client Registration)"
+  },
+  "readOnly": false,
+  "readOnlyVariantAvailable": true,
+  "category": "Marketing / Advertising",
+  "platforms": "Google Ads, Meta Ads, LinkedIn Ads, Microsoft Ads, Reddit Ads, TikTok Ads, X Ads, Pinterest, Snap, Amazon Ads, Amazon DSP, Apple Ads, Walmart Connect, Instacart, Home Depot, Target Roundel, Criteo, eBay Ads, StackAdapt, Vibe CTV, Spotify, Trade Desk, DV360, CM360, SA360, Taboola, Demandbase, Impact, OpenAI Ads, GA4, Search Console, PostHog, Mixpanel, HubSpot, Attio, Salesforce, Shopify",
+  "logo": "https://synterai.com/brand/synter-social-avatar-dark-1024.png",
+  "homepage": "https://synterai.com",
+  "docs": "https://synterai.com/docs/mcp",
+  "privacy": "https://synterai.com/privacy",
+  "terms": "https://synterai.com/terms",
+  "support": "joel@synterai.com"
+}
